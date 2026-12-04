@@ -1,17 +1,93 @@
-# weather_app
 
-A new Flutter project.
+# Breeze Weather App
 
-## Getting Started
+Breeze Weather is a simple weather application developed using Flutter, Dart and SQLite. It provides live weather information and allows users to save weather records locally for offline access.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Search weather by city name
+- Real-time temperature and weather conditions
+- Humidity and wind speed
+- Hourly weather forecast
+- Celsius and Fahrenheit conversion
+- SQLite local database
+- Save and view offline weather records
+- Edit and delete saved records
+- Simple and user-friendly interface
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- SQLite
+- sqflite
+- HTTP
+- Open-Meteo API
+
+## Project Structure
+
+```text
+weather_app/
+├── android/
+├── lib/
+│   ├── main.dart
+│   ├── database_helper.dart
+│   ├── weather_service.dart
+│   └── history_screen.dart
+├── test/
+│   └── widget_test.dart
+├── pubspec.yaml
+└── README.md
+```
+
+## Database
+
+The application uses SQLite to store weather information locally. Users can save, view, update and delete weather records without an internet connection.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/faizanrki7/weather_app.git
+```
+
+Open the project directory:
+
+```bash
+cd weather_app
+```
+
+Install dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run
+```
+
+## Testing
+
+To run the available application tests:
+
+```bash
+flutter test
+```
+
+## Weather API
+
+The application uses the Open-Meteo API to retrieve live weather information. No API key is required for non-commercial use.
+
+Website: https://open-meteo.com/
+
+## Developer
+
+Faizan RKI
+
+## Project Purpose
+
+This project was developed for educational purposes to demonstrate Flutter application development, API integration and SQLite database management.
